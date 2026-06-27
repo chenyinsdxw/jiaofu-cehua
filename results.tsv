@@ -1,0 +1,6 @@
+timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
+2026-06-17T21:02	baseline	教辅策划方案技能	-	80.14	baseline	-	子agent实测D8=22.24。短板：D6(5/2.0) D5(7/11.9) D7(7/8.4)	full_test
+2026-06-17T21:02	round1	教辅策划方案技能	80.14	-	keep	D6+D7	创建竞品分析模板.md + 重写README.md(v1.0→v2.1) + 更新SKILL.md资源引用表	dry_run
+2026-06-17T21:04	round2	教辅策划方案技能	-	-	keep	D5+D6	创建单元体验蓝图模板.md + 情感曲线速查表.md + SKILL.md升级v2.2 + README.md同步	dry_run
+2026-06-17T21:22	round3	教辅策划方案技能	-	-	keep	D2+D3+D5+D7	逻辑链修复：Phase 1.5+Phase 2 Step 0+A轴六层+竞品模板更新+编排逻辑决策模板+反模式3条+异常2条+双轨审查2项	dry_run
+2026-06-17T21:25	round3-score	教辅策划方案技能	-	91.83	verified	全部9维	子agent实测T1=9/10 T2≈8.5/10 T3≈8.5/10 → D8加权8.75/10。三维优势：D2(11.4) D5(16.15) D8(20.13)。无模糊词无AI腔。+11.7分 from baseline	full_test
